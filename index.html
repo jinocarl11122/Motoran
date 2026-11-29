@@ -1,0 +1,79 @@
+‎<!DOCTYPE html>
+‎<html lang="en">
+‎<head>
+‎<meta charset="UTF-8">
+‎<meta name="viewport" content="width=device-width, initial-scale=1.0">
+‎<title>MOTO Drag Bike</title>
+‎<link rel="stylesheet" href="style.css">
+‎</head>
+‎<body>
+‎<header>
+‎  <h1>🏍️ MOTO DRAG BIKE</h1>
+‎  <p>BUILD YOUR DREAM MOTORCYCLE</p>
+‎</header>
+‎
+‎<main>
+‎<section class="garage">
+‎  <h2>YOUR CUSTOM GARAGE</h2>
+‎  <div class="bike">
+‎    <div id="bikeEmoji">🏍️</div>
+‎    <h2 id="bikeName">Yamaha Sniper 155</h2>
+‎    <p id="bikeDescription">Drag Racing Edition</p>
+‎  </div>
+‎
+‎  <div class="controls">
+‎    <label>Select Motorcycle</label>
+‎    <select id="motor">
+‎      <option value="Yamaha Sniper 155">Yamaha Sniper 155</option>
+‎      <option value="Yamaha Aerox 155">Yamaha Aerox 155</option>
+‎      <option value="Yamaha Mio i125">Yamaha Mio i125</option>
+‎      <option value="Honda Click 125">Honda Click 125</option>
+‎      <option value="Honda Click 160">Honda Click 160</option>
+‎      <option value="Honda Winner X">Honda Winner X</option>
+‎      <option value="Honda TMX 125">Honda TMX 125</option>
+‎      <option value="Suzuki Raider R150">Suzuki Raider R150</option>
+‎      <option value="Suzuki Burgman Street">Suzuki Burgman Street</option>
+‎      <option value="Kawasaki Ninja 400">Kawasaki Ninja 400</option>
+‎    </select>
+‎
+‎    <label>Choose Paint Color</label>
+‎    <input type="color" id="paint" value="#ff4500">
+‎
+‎    <label>Choose Mags</label>
+‎    <select id="mags">
+‎      <option value="0">Stock Mags - Free</option>
+‎      <option value="1500">Racing Mags - ₱1,500</option>
+‎      <option value="2500">Lightweight Mags - ₱2,500</option>
+‎      <option value="3500">Premium Mags - ₱3,500</option>
+‎    </select>
+‎
+‎    <label>Racing Accessories</label>
+‎    <div class="accessories">
+‎      <label><input type="checkbox" value="1200"> Racing Exhaust - ₱1,200</label>
+‎      <label><input type="checkbox" value="800"> Racing Handle - ₱800</label>
+‎      <label><input type="checkbox" value="1000"> LED Lights - ₱1,000</label>
+‎      <label><input type="checkbox" value="600"> Racing Decals - ₱600</label>
+‎      <label><input type="checkbox" value="1500"> Custom Seat - ₱1,500</label>
+‎      <label><input type="checkbox" value="900"> Rear Shock - ₱900</label>
+‎    </div>
+‎
+‎    <h3>Total Modification Cost</h3>
+‎    <h2 id="total">₱0</h2>
+‎
+‎    <button onclick="saveDesign()">💾 SAVE DESIGN</button>
+‎    <button class="secondary" onclick="resetDesign()">RESET DESIGN</button>
+‎  </div>
+‎</section>
+‎
+‎<section class="saved">
+‎  <h2>MY SAVED DESIGNS</h2>
+‎  <div id="savedDesigns"></div>
+‎</section>
+‎</main>
+‎
+‎<footer>
+‎  <p>© 2026 MOTO DRAG BIKE | CUSTOM GARAGE</p>
+‎</footer>
+‎<script src="script.js"></script>
+‎</body>
+‎</html>
