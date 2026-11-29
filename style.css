@@ -1,0 +1,139 @@
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: #101318;
+  color: white;
+  font-family: Arial, sans-serif;
+}
+
+header {
+  text-align: center;
+  padding: 30px 15px;
+  background: linear-gradient(120deg,#111,#542000,#111);
+  border-bottom: 3px solid #ff6500;
+}
+
+header h1 {
+  color: #ff7200;
+  font-size: 30px;
+  text-shadow: 0 0 15px #ff4500;
+}
+
+header p {
+  letter-spacing: 4px;
+  font-size: 12px;
+}
+
+main {
+  max-width: 850px;
+  margin: auto;
+  padding: 20px;
+}
+
+.garage, .saved {
+  background: #1b2028;
+  padding: 20px;
+  border-radius: 15px;
+  margin-bottom: 20px;
+  border: 1px solid #363d47;
+}
+
+h2 {
+  color: #ff7900;
+}
+
+.bike {
+  text-align: center;
+  background: radial-gradient(ellipse,#444,#151515 70%);
+  padding: 35px 10px;
+  border-radius: 15px;
+  margin-bottom: 25px;
+}
+
+#bikeEmoji {
+  font-size: 115px;
+  display: inline-block;
+  filter: drop-shadow(0 15px 10px #000);
+  transition: .3s;
+}
+
+#bikeEmoji:hover {
+  transform: scale(1.12) rotate(-5deg);
+}
+
+.controls label {
+  display: block;
+  margin: 15px 0 8px;
+  color: #ffb16b;
+}
+
+select, input[type=color] {
+  width: 100%;
+  padding: 13px;
+  background: #292f39;
+  color: white;
+  border: 1px solid #555;
+  border-radius: 8px;
+}
+
+input[type=color] {
+  height: 55px;
+  cursor: pointer;
+}
+
+.accessories {
+  background: #11161c;
+  padding: 15px;
+  border-radius: 10px;
+}
+
+.accessories label {
+  display: block;
+  margin: 12px 0;
+  color: white;
+}
+
+.accessories input {
+  accent-color: #ff6500;
+}
+
+button {
+  width: 100%;
+  padding: 15px;
+  margin-top: 12px;
+  border: none;
+  border-radius: 8px;
+  background: #ff6500;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #ff8c00;
+}
+
+.secondary {
+  background: #39414e;
+}
+
+.saved-item {
+  background: #292f39;
+  border-radius: 8px;
+  padding: 15px;
+  margin-top: 10px;
+}
+
+.saved-item button {
+  background: #bd3434;
+}
+
+footer {
+  text-align: center;
+  padding: 25px;
+  color: #999;
+}
